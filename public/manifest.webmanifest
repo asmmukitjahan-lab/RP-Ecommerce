@@ -1,0 +1,10 @@
+{
+  "name": "RP - Royal & Premium",
+  "short_name": "RP",
+  "description": "Shop the Best, Live the Premium Life.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b1f",
+  "theme_color": "#d4af37",
+  "icons": []
+}

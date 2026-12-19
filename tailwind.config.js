@@ -1,0 +1,1 @@
+module.exports = { content: ['./app/**/*.{js,jsx}', './components/**/*.{js,jsx}'], theme: { extend: { colors: { navy: { 950: '#060b1f', 900: '#0a1128', 800: '#111c3f' }, gold: { DEFAULT: '#d4af37', light: '#f1d27a' } }, fontFamily: { serif: ['Georgia', 'Cambria', 'serif'] } } }, plugins: [] };

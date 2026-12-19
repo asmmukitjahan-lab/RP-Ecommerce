@@ -1,0 +1,1762 @@
+[
+ {
+  "id": 1,
+  "name": "Royal Wool Overcoat",
+  "category": "fashion",
+  "brand": "Regalis",
+  "description": "Royal Wool Overcoat - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 115.91,
+  "discountPrice": 104.32,
+  "images": [
+   "https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.2,
+  "reviewCount": 36,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 124,
+  "createdAt": "2026-02-10",
+  "flash": false
+ },
+ {
+  "id": 2,
+  "name": "Silk Evening Shirt",
+  "category": "fashion",
+  "brand": "Aurelia",
+  "description": "Silk Evening Shirt - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 193.39,
+  "discountPrice": 154.71,
+  "images": [
+   "https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.2,
+  "reviewCount": 41,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 569,
+  "createdAt": "2026-03-10",
+  "flash": false
+ },
+ {
+  "id": 3,
+  "name": "Navy Tailored Blazer",
+  "category": "fashion",
+  "brand": "Aurelia",
+  "description": "Navy Tailored Blazer - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 260.93,
+  "discountPrice": 182.65,
+  "images": [
+   "https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.3,
+  "reviewCount": 47,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 296,
+  "createdAt": "2026-04-10",
+  "flash": true
+ },
+ {
+  "id": 4,
+  "name": "Gold-Trim Scarf",
+  "category": "fashion",
+  "brand": "Monarch",
+  "description": "Gold-Trim Scarf - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 332.82,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 3.9,
+  "reviewCount": 301,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 176,
+  "createdAt": "2026-05-10",
+  "flash": false
+ },
+ {
+  "id": 5,
+  "name": "Aurora 4K Display",
+  "category": "electronics",
+  "brand": "Velour",
+  "description": "Aurora 4K Display - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 413.53,
+  "discountPrice": 372.18,
+  "images": [
+   "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.8,
+  "reviewCount": 307,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 649,
+  "createdAt": "2026-06-10",
+  "flash": false
+ },
+ {
+  "id": 6,
+  "name": "Studio Wireless Headphones",
+  "category": "electronics",
+  "brand": "Regalis",
+  "description": "Studio Wireless Headphones - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 481.57,
+  "discountPrice": 385.26,
+  "images": [
+   "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 3.9,
+  "reviewCount": 451,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 186,
+  "createdAt": "2026-07-10",
+  "flash": true
+ },
+ {
+  "id": 7,
+  "name": "Noir Smart Speaker",
+  "category": "electronics",
+  "brand": "Regalis",
+  "description": "Noir Smart Speaker - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 93.61,
+  "discountPrice": 65.53,
+  "images": [
+   "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.4,
+  "reviewCount": 304,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 365,
+  "createdAt": "2026-08-10",
+  "flash": false
+ },
+ {
+  "id": 8,
+  "name": "Prime Soundbar",
+  "category": "electronics",
+  "brand": "Regalis",
+  "description": "Prime Soundbar - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 169.04,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 3.9,
+  "reviewCount": 304,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 704,
+  "createdAt": "2026-09-10",
+  "flash": false
+ },
+ {
+  "id": 9,
+  "name": "RP Phantom X",
+  "category": "smartphones",
+  "brand": "Aurelia",
+  "description": "RP Phantom X - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 238.69,
+  "discountPrice": 214.82,
+  "images": [
+   "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": false,
+  "rating": 4.4,
+  "reviewCount": 44,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 627,
+  "createdAt": "2026-10-10",
+  "flash": true
+ },
+ {
+  "id": 10,
+  "name": "Crown Ultra 5G",
+  "category": "smartphones",
+  "brand": "Regalis",
+  "description": "Crown Ultra 5G - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 310.54,
+  "discountPrice": 248.43,
+  "images": [
+   "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.3,
+  "reviewCount": 284,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 487,
+  "createdAt": "2026-11-10",
+  "flash": false
+ },
+ {
+  "id": 11,
+  "name": "Zenith Fold",
+  "category": "smartphones",
+  "brand": "Monarch",
+  "description": "Zenith Fold - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 390,
+  "discountPrice": 273,
+  "images": [
+   "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.4,
+  "reviewCount": 244,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 420,
+  "createdAt": "2026-12-10",
+  "flash": false
+ },
+ {
+  "id": 12,
+  "name": "Lumen Lite",
+  "category": "smartphones",
+  "brand": "Regalis",
+  "description": "Lumen Lite - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 458.7,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.6,
+  "reviewCount": 136,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 133,
+  "createdAt": "2026-01-10",
+  "flash": false
+ },
+ {
+  "id": 13,
+  "name": "Gold Leaf Serum",
+  "category": "beauty",
+  "brand": "Velour",
+  "description": "Gold Leaf Serum - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 74.17,
+  "discountPrice": 66.75,
+  "images": [
+   "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.3,
+  "reviewCount": 187,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 796,
+  "createdAt": "2026-02-10",
+  "flash": false
+ },
+ {
+  "id": 14,
+  "name": "Velvet Matte Lipstick",
+  "category": "beauty",
+  "brand": "Velour",
+  "description": "Velvet Matte Lipstick - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 146.04,
+  "discountPrice": 116.83,
+  "images": [
+   "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.9,
+  "reviewCount": 72,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 574,
+  "createdAt": "2026-03-10",
+  "flash": false
+ },
+ {
+  "id": 15,
+  "name": "Royal Oud Perfume",
+  "category": "beauty",
+  "brand": "Noir & Co",
+  "description": "Royal Oud Perfume - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 218.76,
+  "discountPrice": 153.13,
+  "images": [
+   "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4,
+  "reviewCount": 262,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 481,
+  "createdAt": "2026-04-10",
+  "flash": true
+ },
+ {
+  "id": 16,
+  "name": "Radiance Night Cream",
+  "category": "beauty",
+  "brand": "Aurelia",
+  "description": "Radiance Night Cream - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 288.35,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.6,
+  "reviewCount": 305,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 858,
+  "createdAt": "2026-05-10",
+  "flash": false
+ },
+ {
+  "id": 17,
+  "name": "Marble Table Lamp",
+  "category": "home",
+  "brand": "Noir & Co",
+  "description": "Marble Table Lamp - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 368.88,
+  "discountPrice": 331.99,
+  "images": [
+   "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.2,
+  "reviewCount": 191,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 658,
+  "createdAt": "2026-06-10",
+  "flash": false
+ },
+ {
+  "id": 18,
+  "name": "Velvet Accent Chair",
+  "category": "home",
+  "brand": "Monarch",
+  "description": "Velvet Accent Chair - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 438.47,
+  "discountPrice": 350.78,
+  "images": [
+   "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": false,
+  "rating": 3.9,
+  "reviewCount": 59,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 326,
+  "createdAt": "2026-07-10",
+  "flash": true
+ },
+ {
+  "id": 19,
+  "name": "Linen Bedding Set",
+  "category": "home",
+  "brand": "Aurelia",
+  "description": "Linen Bedding Set - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 51.27,
+  "discountPrice": 35.89,
+  "images": [
+   "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 3.9,
+  "reviewCount": 371,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 367,
+  "createdAt": "2026-08-10",
+  "flash": false
+ },
+ {
+  "id": 20,
+  "name": "Crystal Decanter Set",
+  "category": "home",
+  "brand": "Monarch",
+  "description": "Crystal Decanter Set - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 125.82,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.1,
+  "reviewCount": 209,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 734,
+  "createdAt": "2026-09-10",
+  "flash": false
+ },
+ {
+  "id": 21,
+  "name": "Pro Carbon Racket",
+  "category": "sports",
+  "brand": "Monarch",
+  "description": "Pro Carbon Racket - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 196.12,
+  "discountPrice": 176.51,
+  "images": [
+   "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.2,
+  "reviewCount": 324,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 169,
+  "createdAt": "2026-10-10",
+  "flash": true
+ },
+ {
+  "id": 22,
+  "name": "Elite Running Shoes",
+  "category": "sports",
+  "brand": "Regalis",
+  "description": "Elite Running Shoes - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 270.44,
+  "discountPrice": 216.35,
+  "images": [
+   "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.6,
+  "reviewCount": 78,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 806,
+  "createdAt": "2026-11-10",
+  "flash": false
+ },
+ {
+  "id": 23,
+  "name": "Titan Yoga Mat",
+  "category": "sports",
+  "brand": "Monarch",
+  "description": "Titan Yoga Mat - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 341.23,
+  "discountPrice": 238.86,
+  "images": [
+   "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.8,
+  "reviewCount": 266,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 132,
+  "createdAt": "2026-12-10",
+  "flash": false
+ },
+ {
+  "id": 24,
+  "name": "Aero Cycling Helmet",
+  "category": "sports",
+  "brand": "Monarch",
+  "description": "Aero Cycling Helmet - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 413.5,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.4,
+  "reviewCount": 464,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 190,
+  "createdAt": "2026-01-10",
+  "flash": false
+ },
+ {
+  "id": 25,
+  "name": "Regent Chronograph",
+  "category": "watches",
+  "brand": "Velour",
+  "description": "Regent Chronograph - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 492.37,
+  "discountPrice": 443.13,
+  "images": [
+   "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.1,
+  "reviewCount": 224,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 417,
+  "createdAt": "2026-02-10",
+  "flash": false
+ },
+ {
+  "id": 26,
+  "name": "Sovereign Automatic",
+  "category": "watches",
+  "brand": "Monarch",
+  "description": "Sovereign Automatic - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 104.14,
+  "discountPrice": 83.31,
+  "images": [
+   "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.9,
+  "reviewCount": 89,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 134,
+  "createdAt": "2026-03-10",
+  "flash": false
+ },
+ {
+  "id": 27,
+  "name": "Slate Minimalist",
+  "category": "watches",
+  "brand": "Regalis",
+  "description": "Slate Minimalist - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 172.59,
+  "discountPrice": 120.81,
+  "images": [
+   "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": false,
+  "rating": 4.5,
+  "reviewCount": 18,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 546,
+  "createdAt": "2026-04-10",
+  "flash": true
+ },
+ {
+  "id": 28,
+  "name": "Gold Heritage Dress",
+  "category": "watches",
+  "brand": "Regalis",
+  "description": "Gold Heritage Dress - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 251.48,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.1,
+  "reviewCount": 14,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 199,
+  "createdAt": "2026-05-10",
+  "flash": false
+ },
+ {
+  "id": 29,
+  "name": "Leather Weekender",
+  "category": "bags",
+  "brand": "Noir & Co",
+  "description": "Leather Weekender - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 320.77,
+  "discountPrice": 288.69,
+  "images": [
+   "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.5,
+  "reviewCount": 175,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 178,
+  "createdAt": "2026-06-10",
+  "flash": false
+ },
+ {
+  "id": 30,
+  "name": "Navy Tote",
+  "category": "bags",
+  "brand": "Velour",
+  "description": "Navy Tote - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 396.21,
+  "discountPrice": 316.97,
+  "images": [
+   "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.8,
+  "reviewCount": 347,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 742,
+  "createdAt": "2026-07-10",
+  "flash": true
+ },
+ {
+  "id": 31,
+  "name": "Gold-Clasp Clutch",
+  "category": "bags",
+  "brand": "Monarch",
+  "description": "Gold-Clasp Clutch - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 469.66,
+  "discountPrice": 328.76,
+  "images": [
+   "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.8,
+  "reviewCount": 411,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 746,
+  "createdAt": "2026-08-10",
+  "flash": false
+ },
+ {
+  "id": 32,
+  "name": "Urban Backpack",
+  "category": "bags",
+  "brand": "Monarch",
+  "description": "Urban Backpack - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 83.18,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.2,
+  "reviewCount": 213,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 156,
+  "createdAt": "2026-09-10",
+  "flash": false
+ },
+ {
+  "id": 33,
+  "name": "Titan Console",
+  "category": "gaming",
+  "brand": "Monarch",
+  "description": "Titan Console - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 153.33,
+  "discountPrice": 138,
+  "images": [
+   "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 3.9,
+  "reviewCount": 46,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 263,
+  "createdAt": "2026-10-10",
+  "flash": true
+ },
+ {
+  "id": 34,
+  "name": "Phantom RGB Keyboard",
+  "category": "gaming",
+  "brand": "Aurelia",
+  "description": "Phantom RGB Keyboard - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 225.97,
+  "discountPrice": 180.78,
+  "images": [
+   "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.2,
+  "reviewCount": 38,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 154,
+  "createdAt": "2026-11-10",
+  "flash": false
+ },
+ {
+  "id": 35,
+  "name": "Vortex Gaming Mouse",
+  "category": "gaming",
+  "brand": "Regalis",
+  "description": "Vortex Gaming Mouse - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 295,
+  "discountPrice": 206.5,
+  "images": [
+   "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.4,
+  "reviewCount": 198,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 678,
+  "createdAt": "2026-12-10",
+  "flash": false
+ },
+ {
+  "id": 36,
+  "name": "Apex Pro Controller",
+  "category": "gaming",
+  "brand": "Regalis",
+  "description": "Apex Pro Controller - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 368.23,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": false,
+  "rating": 4.5,
+  "reviewCount": 88,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 699,
+  "createdAt": "2026-01-10",
+  "flash": false
+ },
+ {
+  "id": 37,
+  "name": "Gold Cufflinks",
+  "category": "accessories",
+  "brand": "Noir & Co",
+  "description": "Gold Cufflinks - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 443.27,
+  "discountPrice": 398.94,
+  "images": [
+   "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.5,
+  "reviewCount": 254,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 175,
+  "createdAt": "2026-02-10",
+  "flash": false
+ },
+ {
+  "id": 38,
+  "name": "Leather Card Holder",
+  "category": "accessories",
+  "brand": "Monarch",
+  "description": "Leather Card Holder - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 55.04,
+  "discountPrice": 44.03,
+  "images": [
+   "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.9,
+  "reviewCount": 250,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 541,
+  "createdAt": "2026-03-10",
+  "flash": false
+ },
+ {
+  "id": 39,
+  "name": "Aviator Sunglasses",
+  "category": "accessories",
+  "brand": "Aurelia",
+  "description": "Aviator Sunglasses - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 131.35,
+  "discountPrice": 91.94,
+  "images": [
+   "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4,
+  "reviewCount": 395,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 400,
+  "createdAt": "2026-04-10",
+  "flash": true
+ },
+ {
+  "id": 40,
+  "name": "Silk Pocket Square",
+  "category": "accessories",
+  "brand": "Monarch",
+  "description": "Silk Pocket Square - crafted with premium materials and finished with signature RP gold detailing.",
+  "price": 206.66,
+  "discountPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=85",
+   "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85"
+  ],
+  "inStock": true,
+  "rating": 4.7,
+  "reviewCount": 94,
+  "colors": [
+   "Navy",
+   "Gold",
+   "Black"
+  ],
+  "sizes": [],
+  "specs": {
+   "Material": "Premium grade",
+   "Warranty": "2 years",
+   "Origin": "Imported"
+  },
+  "reviews": [
+   {
+    "user": "Aisha K.",
+    "rating": 5,
+    "text": "Exceptional quality."
+   },
+   {
+    "user": "Rahim M.",
+    "rating": 4,
+    "text": "Worth every penny."
+   }
+  ],
+  "sold": 578,
+  "createdAt": "2026-05-10",
+  "flash": false
+ }
+]

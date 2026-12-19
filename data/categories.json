@@ -1,0 +1,52 @@
+[
+ {
+  "id": "fashion",
+  "name": "Fashion",
+  "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "electronics",
+  "name": "Electronics",
+  "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "smartphones",
+  "name": "Smartphones",
+  "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "beauty",
+  "name": "Beauty",
+  "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "home",
+  "name": "Home & Living",
+  "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "sports",
+  "name": "Sports",
+  "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "watches",
+  "name": "Watches",
+  "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "bags",
+  "name": "Bags",
+  "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "gaming",
+  "name": "Gaming",
+  "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=85"
+ },
+ {
+  "id": "accessories",
+  "name": "Accessories",
+  "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85"
+ }
+]

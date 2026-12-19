@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{background:#0a1128;color:#e5e7eb;overflow-x:hidden}
+::selection{background:#d4af37;color:#060b1f}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#060b1f}
+::-webkit-scrollbar-thumb{background:#344061;border-radius:999px}
+::-webkit-scrollbar-thumb:hover{background:#d4af37}
+button,a,input,select{transition-property:color,background-color,border-color,opacity,transform}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #d4af37;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
